@@ -3980,7 +3980,7 @@ TravelNodeMap::PathFindResult TravelNodeMap::testPathToLoop(const WorldPosition&
 
     std::unique_ptr<PathFinder> pathfinder = std::make_unique<PathFinder>(bot);
 
-    pathfinder->setAreaCost(NAV_AREA_WATER, 10.0f);
+    pathfinder->setAreaCost(NAV_AREA_WATER, 3.0f);
     pathfinder->setAreaCost(12, 5.0f);
     pathfinder->setAreaCost(13, 20.0f);
 
