@@ -6002,7 +6002,7 @@ bool DebugAction::HandleNodes(Event& event, Player* requester, const std::string
         float dist = pos.distance(*startNode->getPosition());
         
         std::unique_ptr<PathFinder> pathfinder = std::make_unique<PathFinder>(bot);
-        pathfinder->setAreaCost(NAV_AREA_WATER, 10.0f);
+        pathfinder->setAreaCost(NAV_AREA_WATER, 3.0f);
         pathfinder->setAreaCost(12, 5.0f);
         pathfinder->setAreaCost(13, 20.0f);
         pathfinder->calculate(pos.getVector3(), startNode->getPosition()->getVector3(), false);
